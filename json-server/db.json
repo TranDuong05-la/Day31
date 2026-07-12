@@ -1,0 +1,29 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Team Meeting",
+      "description": "Meeting with team",
+      "category": "meeting",
+      "priority": "high",
+      "startTime": "10:30",
+      "endTime": "12:00",
+      "dueDate": "2026-06-20",
+      "cardColor": "blue",
+      "isCompleted": false
+    },
+    {
+      "title": "create a meeting",
+      "description": "meeting",
+      "category": "development",
+      "priority": "high",
+      "startTime": "11:57",
+      "endTime": "16:57",
+      "dueDate": "2026-05-06",
+      "cardColor": "pink",
+      "isCompleted": true,
+      "id": "sN24MoRy5zk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
